@@ -22,4 +22,21 @@ document.addEventListener('DOMContentLoaded', () => {
             content.classList.remove('show');
         }
     });
+
+    // Mobile Hamburger Menu Toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('nav');
+    if (menuToggle && nav) {
+        menuToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            nav.classList.toggle('nav-open');
+        });
+
+        // Close mobile nav when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!nav.contains(e.target) && !menuToggle.contains(e.target)) {
+                nav.classList.remove('nav-open');
+            }
+        });
+    }
 });
