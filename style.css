@@ -166,6 +166,75 @@ nav a {
 nav a:hover, nav a.active { color: var(--gold); }
 .nav-icon { display: none; width: 20px; height: 20px; }
 
+/* Navigation Dropdown - Sleek & Elite */
+.dropdown {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.dropdown-toggle {
+    color: var(--gold) !important;
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+}
+
+.dropdown-toggle:hover {
+    background: rgba(212, 175, 55, 0.2);
+    border-color: var(--gold);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    background-color: #0c0c0c;
+    min-width: 240px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    z-index: 1001;
+    padding: 6px 0;
+}
+
+.dropdown-content a {
+    color: var(--text-light) !important;
+    padding: 10px 18px;
+    text-decoration: none;
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.2s ease;
+    border-left: 2px solid transparent;
+}
+
+.dropdown-content a:hover {
+    background: rgba(212, 175, 55, 0.12);
+    color: var(--gold) !important;
+    border-left-color: var(--gold);
+}
+
+.dropdown-content.show {
+    display: block !important;
+}
+
 /* Hero */
 .hero {
     padding: 120px 20px;
