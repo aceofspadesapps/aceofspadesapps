@@ -511,8 +511,8 @@ nav a:hover, nav a.active { color: var(--gold); }
 /* MOBILE FIXES */
 @media (max-width: 768px) {
     header { padding: 12px 15px; }
-    .nav-text { display: none; }
-    .nav-icon { display: block; }
+    .nav-text { display: inline !important; }
+    .nav-icon { display: none !important; }
     nav { gap: 15px; }
     .brand-name { font-size: 0.9rem; letter-spacing: 0.5px; }
 
