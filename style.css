@@ -290,6 +290,17 @@ nav a:hover, nav a.active { color: var(--gold); }
         box-shadow: 0 10px 30px rgba(0,0,0,0.9);
     }
 
+    .hero {
+        padding: 50px 15px !important;
+    }
+    .hero h1 {
+        font-size: 2rem !important;
+    }
+    .hero p {
+        font-size: 0.9rem !important;
+        line-height: 1.5 !important;
+    }
+
     nav.nav-open {
         display: flex !important;
     }
