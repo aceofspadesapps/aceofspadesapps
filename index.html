@@ -81,18 +81,11 @@
             overflow-x: auto;
             scroll-snap-type: x mandatory;
             background: #000;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
         }
         .hub-gallery::-webkit-scrollbar {
-            height: 10px !important;
-            display: block !important;
-        }
-        .hub-gallery::-webkit-scrollbar-track {
-            background: rgba(255, 255, 255, 0.05) !important;
-        }
-        .hub-gallery::-webkit-scrollbar-thumb {
-            background: var(--gold) !important;
-            border-radius: 10px;
-            border: 2px solid #000;
+            display: none !important;
         }
 
         .hub-img {
@@ -213,7 +206,7 @@
         <h2 style="font-family: 'Cinzel', serif; color: var(--gold); font-size: 1.8rem; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px; border-bottom: 2px solid var(--card-border); padding-bottom: 10px;">Live on Google Play</h2>
         <div class="hub-grid">
             <!-- MODULE 01: AUDIO PLAYER -->
-            <a href="audioplayer.html" class="hub-tile">
+            <div class="hub-tile">
                 <div class="ribbon-wrapper"><div class="ribbon">LIVE ON GOOGLE PLAY</div></div>
                 <div class="hub-gallery">
                     <img src="player-photos/this one.png" class="hub-img">
@@ -229,12 +222,15 @@
                 <div class="hub-info">
                     <h3 class="hub-title" style="color: var(--gold) !important;">ACE AUDIO PLAYER Music & EQ</h3>
                     <p class="hub-desc">Pro-X audio player with 10-band EQ, FLAC support, and 15 languages.</p>
-                    <div class="deploy-btn">OPEN DETAILS 01 ❯</div>
+                    <div style="display: flex; gap: 8px; margin-top: 15px;">
+                        <a href="audioplayer.html" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0;">DETAILS ❯</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.aceofspadesapps.aceaudioplayer" target="_blank" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0; background: rgba(212,175,55,0.15);">GOOGLE PLAY ↗</a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
             <!-- MODULE 02: CALORIES -->
-            <a href="calories.html" class="hub-tile">
+            <div class="hub-tile">
                 <div class="ribbon-wrapper"><div class="ribbon">LIVE ON GOOGLE PLAY</div></div>
                 <div class="hub-gallery">
                     <img src="ckal-photos/1.png" class="hub-img">
@@ -245,12 +241,15 @@
                 <div class="hub-info">
                     <h3 class="hub-title" style="color: var(--gold) !important;">ACE: Offline Calorie Tracker</h3>
                     <p class="hub-desc">Fast, offline macro tracker with full nutrition logs and 15 languages.</p>
-                    <div class="deploy-btn">OPEN DETAILS 02 ❯</div>
+                    <div style="display: flex; gap: 8px; margin-top: 15px;">
+                        <a href="calories.html" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0;">DETAILS ❯</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.aceofspades.calorietracker" target="_blank" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0; background: rgba(212,175,55,0.15);">GOOGLE PLAY ↗</a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
             <!-- MODULE 03: ACEPASS -->
-            <a href="acepass.html" class="hub-tile">
+            <div class="hub-tile">
                 <div class="ribbon-wrapper"><div class="ribbon">LIVE ON GOOGLE PLAY</div></div>
                 <div class="hub-gallery">
                     <img src="acepass-photos/1 Every password in one vault.png" class="hub-img">
@@ -263,12 +262,15 @@
                 <div class="hub-info">
                     <h3 class="hub-title" style="color: var(--gold) !important;">AcePass: Offline Vault & 2FA</h3>
                     <p class="hub-desc">Local password manager, ghost notes, and 2FA vault with OCR scanner.</p>
-                    <div class="deploy-btn">OPEN DETAILS 03 ❯</div>
+                    <div style="display: flex; gap: 8px; margin-top: 15px;">
+                        <a href="acepass.html" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0;">DETAILS ❯</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.aceofspadesapps.acepass" target="_blank" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0; background: rgba(212,175,55,0.15);">GOOGLE PLAY ↗</a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
             <!-- MODULE 04: VAULT -->
-            <a href="vault.html" class="hub-tile">
+            <div class="hub-tile">
                 <div class="ribbon-wrapper"><div class="ribbon">LIVE ON GOOGLE PLAY</div></div>
                 <div class="hub-gallery">
                     <img src="vault-photos/Store_3_Vault_Master.png" class="hub-img">
@@ -283,12 +285,15 @@
                 <div class="hub-info">
                     <h3 class="hub-title" style="color: var(--gold) !important;">Elite Calculator Vault HidePro</h3>
                     <p class="hub-desc">Disguised scientific calculator with encrypted media storage and strict local privacy.</p>
-                    <div class="deploy-btn">OPEN DETAILS 04 ❯</div>
+                    <div style="display: flex; gap: 8px; margin-top: 15px;">
+                        <a href="vault.html" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0;">DETAILS ❯</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.elite.vault.pro" target="_blank" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0; background: rgba(212,175,55,0.15);">GOOGLE PLAY ↗</a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
             <!-- MODULE 05: DRAWING WORDS -->
-            <a href="drawingwords.html" class="hub-tile">
+            <div class="hub-tile">
                 <div class="ribbon-wrapper"><div class="ribbon">LIVE ON GOOGLE PLAY</div></div>
                 <div class="hub-gallery">
                     <img src="drawing-photos/store_main.png" class="hub-img">
@@ -297,13 +302,16 @@
                 </div>
                 <div class="hub-info">
                     <h3 class="hub-title" style="color: var(--gold) !important;">DRAWING WORDS: My Secret Diary</h3>
-                    <p class="hub-desc">A private creative diary and sketchbook inspired by Harper Mary.</p>
-                    <div class="deploy-btn">OPEN DETAILS 05 ❯</div>
+                    <p class="hub-desc">Pro creative diary and sketchbook inspired by Harper Mary.</p>
+                    <div style="display: flex; gap: 8px; margin-top: 15px;">
+                        <a href="drawingwords.html" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0;">DETAILS ❯</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.aceofspades.drawingwords" target="_blank" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0; background: rgba(212,175,55,0.15);">GOOGLE PLAY ↗</a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
             <!-- MODULE 06: TABLE TRACKER -->
-            <a href="tabletracker.html" class="hub-tile">
+            <div class="hub-tile">
                 <div class="ribbon-wrapper"><div class="ribbon">LIVE ON GOOGLE PLAY</div></div>
                 <div class="hub-gallery">
                     <img src="tabletracker-photos/1.png" class="hub-img">
@@ -314,9 +322,12 @@
                 <div class="hub-info">
                     <h3 class="hub-title" style="color: var(--gold) !important;">ACE TABLE TRACKER</h3>
                     <p class="hub-desc">Inspired by mum. Private medication tracking and inventory alerts.</p>
-                    <div class="deploy-btn">OPEN DETAILS 06 ❯</div>
+                    <div style="display: flex; gap: 8px; margin-top: 15px;">
+                        <a href="tabletracker.html" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0;">DETAILS ❯</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.aceofspades.acetabletracker" target="_blank" class="deploy-btn" style="flex: 1; text-align: center; text-decoration: none; margin-top: 0; background: rgba(212,175,55,0.15);">GOOGLE PLAY ↗</a>
+                    </div>
                 </div>
-            </a>
+            </div>
         </div>
 
         <h2 style="font-family: 'Cinzel', serif; color: var(--gold); font-size: 1.8rem; margin: 60px 0 20px 0; text-transform: uppercase; letter-spacing: 2px; border-bottom: 2px solid var(--card-border); padding-bottom: 10px;">In Beta & Development</h2>

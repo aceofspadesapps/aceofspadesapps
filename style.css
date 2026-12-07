@@ -301,6 +301,10 @@ nav a:hover, nav a.active { color: var(--gold); }
         line-height: 1.5 !important;
     }
 
+    .manifesto-grid {
+        grid-template-columns: 1fr !important;
+    }
+
     nav.nav-open {
         display: flex !important;
     }
