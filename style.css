@@ -113,6 +113,16 @@ header {
     align-items: center;
 }
 
+@media (max-width: 768px) {
+    header { padding: 10px 10px; }
+    .logo-container { gap: 8px; }
+    .logo-img { height: 26px; }
+    .brand-name { font-size: 0.8rem; letter-spacing: 0.5px; }
+    nav { gap: 6px; }
+    nav a { font-size: 0.65rem; }
+    .dropdown-toggle { font-size: 0.6rem; padding: 3px 5px; gap: 3px; }
+}
+
 .logo-container {
     display: flex;
     align-items: center;
